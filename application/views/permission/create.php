@@ -93,13 +93,7 @@
                         <td><input type="checkbox" name="permission[]" id="permission" value="viewCategory" class="minimal"></td>
                         <td><input type="checkbox" name="permission[]" id="permission" value="deleteCategory" class="minimal"></td>
                       </tr>
-                      <tr>
-                        <td>Warehouse</td>
-                        <td><input type="checkbox" name="permission[]" id="permission" value="createStore" class="minimal"></td>
-                        <td><input type="checkbox" name="permission[]" id="permission" value="updateStore" class="minimal"></td>
-                        <td><input type="checkbox" name="permission[]" id="permission" value="viewStore" class="minimal"></td>
-                        <td><input type="checkbox" name="permission[]" id="permission" value="deleteStore" class="minimal"></td>
-                      </tr>
+                     
                       <tr>
                         <td>Elements</td>
                         <td><input type="checkbox" name="permission[]" id="permission" value="createAttribute" class="minimal"></td>
@@ -122,13 +116,7 @@
                         <td><input type="checkbox" name="permission[]" id="permission" value="deleteOrder" class="minimal"></td>
                       </tr>
                       
-                      <tr>
-                        <td>Company</td>
-                        <td> - </td>
-                        <td><input type="checkbox" name="permission[]" id="permission" value="updateCompany" class="minimal"></td>
-                        <td> - </td>
-                        <td> - </td>
-                      </tr>
+                     
                   
                     </tbody>
                   </table>

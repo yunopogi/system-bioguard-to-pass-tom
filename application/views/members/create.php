@@ -50,7 +50,7 @@
                 <div class="row">
                 <div class="col-md-6">
                 <div class="form-group">
-                  <label for="groups">Permission</label>
+                  <label for="groups">Access Control</label>
                   <select class="form-control" id="groups" name="groups">
                     <option value="">Select Permission</option>
                     <?php foreach ($group_data as $k => $v): ?>
